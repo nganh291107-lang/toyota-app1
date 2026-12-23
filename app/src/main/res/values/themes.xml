@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.CarKitKatLauncher" parent="@android:style/Theme.Black.NoTitleBar.Fullscreen" />
+</resources>

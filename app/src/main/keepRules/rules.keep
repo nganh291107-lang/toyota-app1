@@ -1,0 +1,21 @@
+# R8 rules for Android 4.1-4.4.4 compatibility
+-keep class org.conscrypt.** { *; }
+-dontwarn org.conscrypt.**
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn javax.annotation.**
+-dontwarn org.codehaus.mojo.animal_sniffer.**
+
+# BRouter & Mapsforge offline routing/rendering
+-keep class btools.** { *; }
+-dontwarn btools.**
+-keep class org.mapsforge.** { *; }
+-dontwarn org.mapsforge.**
+-keep class com.caverock.androidsvg.** { *; }
+-dontwarn com.caverock.androidsvg.**
+
+# Preserve @JavascriptInterface methods for AndroidYtBridge in release builds
+-keepattributes JavascriptInterface
+-keepclassmembers class * {
+    @android.webkit.JavascriptInterface <methods>;
+}
